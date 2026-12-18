@@ -1,0 +1,22 @@
+/* lede-admin.css: Lede Admin, the back office in the Lede look. Load order: Bootstrap, ../assets/css/gb-base.css,
+   ../lede/assets/css/lede.css (colours, header, blocks, buttons), ../assets/css/gb-admin.css (the shared shell), then this file.
+   It follows Lede's colour presets, because it only reuses Lede's own properties. */
+[data-gb-direction="l"] {
+  --gb-admin-pad: var(--gb-pad);
+  --gb-aside-bg: var(--gb-head-bg);
+  --gb-aside-on-bg: var(--gb-acc-bot);
+  --gb-aside-on-fg: var(--gb-acc-fg);
+  --gb-aside-count-bg: var(--gb-acc-bot);
+  --gb-aside-count-fg: var(--gb-acc-fg);
+  --gb-chart-bar: light-dark(#b9c0c8, #4a525c);
+  --gb-chart-now: var(--gb-acc-bot);
+}
+
+@layer components {
+  /* The page stays Lede's centred box: dark strip, grey header with the bevelled menu; figures are set in the serif */
+  .gb-head .gb-aside-brand { padding: 0; }
+  .gb-aside-nav .nav-link { font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  .gb-stat dt { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  .gb-stat-value { font: 400 2.25rem/1.2 var(--gb-serif); }
+  .gb-avatar { border: 2px solid var(--gb-card-bg); box-shadow: 0 0 0 1px var(--gb-rule); }
+}

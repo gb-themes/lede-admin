@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Generated from lede-admin/src by build.mjs: edit the source, not this file -->
+<html lang="en" data-gb-direction="l">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · Lede Admin</title>
+  <meta name="description" content="{{description}}">
+  {{robots}}
+  <meta property="og:site_name" content="Lede Admin">
+  <meta name="theme-color" content="#16202a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/gb-base.css">
+  <link rel="stylesheet" href="assets/css/lede.css">
+  <link rel="stylesheet" href="assets/css/gb-admin.css">
+  <link rel="stylesheet" href="assets/css/lede-admin.css">
+  <!-- Apply the saved colour mode and preset before first paint (no flash); no saved choice = Auto, which follows the device -->
+  <script>try { const d = document.documentElement, m = localStorage.getItem('gb-mode'), p = localStorage.getItem('gb-preset'); if (m) d.dataset.bsTheme = m; if (p && p !== 'custom') d.dataset.gbPreset = p; } catch {}</script>
+</head>
+<body>
+  <a class="visually-hidden-focusable gb-skip" href="#main">Skip to content</a>
+  <div class="gb-admin gb-admin-top">
+    {{include:topbar}}
+    <main class="container" id="main">
+{{main}}
+    </main>
+  </div>
+  <dialog class="drawer drawer-start gb-aside-drawer" id="sideDrawer" aria-label="Menu">
+    <div class="drawer-body p-0">
+      {{include:side id=Menu}}
+    </div>
+  </dialog>
+
+  <script type="module" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gb-ui.js" defer></script>
+  <script src="assets/js/gb-mode.js" defer></script>
+  <script src="assets/js/gb-validate.js" defer></script>
+</body>
+</html>
