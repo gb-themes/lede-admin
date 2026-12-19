@@ -38,7 +38,7 @@
 :root, [data-gb-preset="1"] { --gb-link: #1a65a0; --gb-link-dk: #7fc1ee; --gb-on-dark-link: #9fd2f5; --gb-accent: #1c6fb2; --gb-acc-fg: #fff; --gb-pill: #1f3a52; }
 /* Also on [data-gb-preset], so a preset swatch mixes its own colours */
 [data-gb-direction="l"], [data-gb-direction="l"] [data-gb-preset] {
-  --gb-acc-bot: var(--gb-accent); --gb-acc-top: color-mix(in oklch, var(--gb-accent), white 10%);
+  --gb-acc-bot: var(--gb-accent); --gb-acc-top: color-mix(in oklch, var(--gb-accent), white 6%);
   --gb-acc-edge: color-mix(in oklch, var(--gb-accent), black 15%); --gb-pill-bot: var(--gb-pill); --gb-band: linear-gradient(120deg, var(--gb-dark) 40%, color-mix(in oklch, var(--gb-pill), var(--gb-dark) 30%));
   --gb-warm: var(--gb-accent);
   --gb-tint: light-dark(color-mix(in oklab, var(--gb-link) 7%, #f4f6f9), color-mix(in oklab, var(--gb-link-dk) 8%, #1a1d21));
